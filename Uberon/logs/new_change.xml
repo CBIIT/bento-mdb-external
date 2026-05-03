@@ -1,0 +1,67 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<databaseChangeLog 
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:neo4j="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xsi:schemaLocation="
+        http://www.liquibase.org/xml/ns/dbchangelog 
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+<changeSet id="1" author="Tazeen">
+
+    <neo4j:cypher><![CDATA[
+    CREATE INDEX term_origin_lookup IF NOT EXISTS
+    FOR (t:term)
+    ON (t.origin_name, t.origin_id);
+    ]]></neo4j:cypher>
+
+    <neo4j:cypher><![CDATA[
+    CREATE INDEX value_set_handle_idx IF NOT EXISTS
+    FOR (vs:value_set)
+    ON (vs.handle);
+    ]]></neo4j:cypher>
+
+    <neo4j:cypher><![CDATA[
+    CREATE INDEX tag_key_value_idx IF NOT EXISTS
+    FOR (tag:tag)
+    ON (tag.key, tag.value);
+    ]]></neo4j:cypher>
+
+</changeSet>
+
+<changeSet id="2" author="Tazeen Shaukat"> 
+    <neo4j:cypher><![CDATA[
+    CALL {
+
+    WITH "CDEPV-20260420" AS commit_id
+
+    // ---------- CREATE TERM ----------
+    MERGE (t:term {
+        origin_name: "CRDC",
+        origin_id: "CRDC0001"
+    })
+    ON CREATE SET
+        t.nanoid = "Vsv9y2",
+        t._commit = commit_id,
+        t.value = "uberon valueset reference",
+        t.origin_version = "1",
+        t.handle = "uberon_valueset_reference"
+
+    // ---------- CREATE TAGS ----------
+    MERGE (tag1:tag {key: "provenance", value: "CTOS experts"})
+    MERGE (tag2:tag {key: "added", value: "04-20-2026"})
+
+    MERGE (t)-[:has_tag]->(tag1)
+    MERGE (t)-[:has_tag]->(tag2)
+
+    WITH t
+
+    // ---------- LINK TO VALUE SET ----------
+    MATCH (vs:value_set {handle: "uberon_terms_valueset"})
+    MERGE (t)-[:specifies_value_set]->(vs)
+
+    }
+    ]]></neo4j:cypher>
+</changeSet>
+
+</databaseChangeLog>

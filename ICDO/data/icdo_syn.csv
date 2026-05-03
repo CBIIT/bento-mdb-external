@@ -1,0 +1,1189 @@
+Level,ICDO3.2,Term
+Synonym,8000/0,"Tumor, benign"
+Synonym,8000/0,"Unclassified tumor, benign"
+Synonym,8000/1,"Neoplasm, NOS"
+Synonym,8000/1,"Tumor, NOS"
+Synonym,8000/1,"Unclassified tumor, borderline malignancy"
+Synonym,8000/1,"Unclassified tumor, uncertain whether benign or malignant"
+Synonym,8000/3,"Blastoma, NOS"
+Synonym,8000/3,"Tumor, malignant, NOS"
+Synonym,8000/3,Cancer
+Synonym,8000/3,Malignancy
+Synonym,8000/3,"Unclassified tumor, malignant"
+Synonym,8000/6,"Neoplasm, secondary"
+Synonym,8000/6,Tumor embolus
+Synonym,8000/6,"Tumor, metastatic"
+Synonym,8000/6,"Tumor, secondary"
+Synonym,8000/9,"Unclassified tumor, malignant, uncertain whether primary or metastatic"
+Synonym,8001/1,"Tumor cells, NOS"
+Synonym,8004/3,"Malignant tumor, fusiform cell type"
+Synonym,8010/2,"Intraepithelial carcinoma, NOS"
+Synonym,8010/3,"Epithelial tumor, malignant"
+Synonym,8010/6,Secondary carcinoma
+Synonym,8011/3,"Epithelioma, NOS"
+Synonym,8023/3,NUT carcinoma
+Synonym,8023/3,NUT midline carcinoma
+Synonym,8033/3,Sarcomatoid carcinoma
+Synonym,8041/3,Reserve cell carcinoma
+Synonym,8041/3,Round cell carcinoma
+Synonym,8041/3,"Small cell carcinoma, pulmonary type"
+Synonym,8045/3,Mixed small cell carcinoma
+Synonym,8051/3,Verrucous epidermoid carcinoma
+Synonym,8051/3,Verrucous squamous cell carcinoma
+Synonym,8052/0,Keratotic papilloma
+Synonym,8052/0,Squamous papilloma
+Synonym,8052/2,Papillary squamous cell carcinoma in situ
+Synonym,8052/3,Papillary epidermoid carcinoma
+Synonym,8054/3,Condylomatous carcinoma
+Synonym,8060/0,"Papillomatosis, NOS"
+Synonym,8070/2,"Epidermoid carcinoma in situ, NOS"
+Synonym,8070/2,"Intraepidermal carcinoma, NOS"
+Synonym,8070/2,Intraepithelial squamous cell carcinoma
+Synonym,8070/3,"Squamous cell carcinoma, usual type"
+Synonym,8070/3,"Epidermoid carcinoma, NOS"
+Synonym,8070/3,Squamous carcinoma
+Synonym,8070/3,Squamous cell epithelioma
+Synonym,8071/3,"Epidermoid carcinoma, keratinizing"
+Synonym,8071/3,"Squamous cell carcinoma, large cell, keratinizing"
+Synonym,8072/3,"Epidermoid carcinoma, large cell, nonkeratinizing"
+Synonym,8072/3,"Squamous cell carcinoma, nonkeratinizing, NOS"
+Synonym,8073/3,"Epidermoid carcinoma, small cell, nonkeratinizing"
+Synonym,8074/3,"Epidermoid carcinoma, spindle cell"
+Synonym,8074/3,"Squamous cell carcinoma, sarcomatoid"
+Synonym,8075/3,"Squamous cell carcinoma, acantholytic"
+Synonym,8075/3,"Squamous cell carcinoma, pseudoglandular"
+Synonym,8076/2,Epidermoid carcinoma in situ with questionable stromal invasion
+Synonym,8077/0,"Squamous intraepithelial neoplasia, grade I"
+Synonym,8077/0,Low grade squamous intraepithelial lesion
+Synonym,8077/2,"Squamous intraepithelial neoplasia, grade II"
+Synonym,8077/2,"Squamous intraepithelial neoplasia, grade III"
+Synonym,8077/2,"Squamous dysplasia, high grade"
+Synonym,8077/2,High grade squamous intraepithelial lesion
+Synonym,8077/2,AIN III
+Synonym,8077/2,"CIN III, NOS"
+Synonym,8077/2,CIN III with severe dysplasia
+Synonym,8077/2,VAIN III
+Synonym,8077/2,VIN III
+Synonym,8081/2,"Intraepidermal squamous cell carcinoma, Bowen type"
+Synonym,8082/3,Lymphoepithelioma
+Synonym,8082/3,Lymphoepithelioma-like carcinoma
+Synonym,8090/3,Basal cell epithelioma
+Synonym,8090/3,Rodent ulcer
+Synonym,8091/3,Multifocal superficial basal cell carcinoma
+Synonym,8091/3,Multicentric basal cell carcinoma
+Synonym,8092/3,"Basal cell carcinoma, desmoplastic type"
+Synonym,8092/3,"Basal cell carcinoma, morpheic"
+Synonym,8093/3,"Fibroepithelioma, NOS"
+Synonym,8093/3,Fibroepithelioma of Pinkus type
+Synonym,8093/3,"Fibroepithelial basal cell carcinoma, Pinkus type"
+Synonym,8093/3,Pinkus tumor
+Synonym,8094/3,Mixed basal-squamous cell carcinoma
+Synonym,8100/0,Brooke tumor
+Synonym,8100/0,Epithelioma adenoides cysticum
+Synonym,8102/3,Trichilemmal carcinoma
+Synonym,8103/1,Proliferating trichilemmal tumor
+Synonym,8110/0,"Pilomatrixoma, NOS"
+Synonym,8110/0,Calcifying epithelioma of Malherbe
+Synonym,8110/3,Pilomatrix carcinoma
+Synonym,8110/3,Matrical carcinoma
+Synonym,8110/3,"Pilomatricoma, malignant"
+Synonym,8110/3,"Pilomatrixoma, malignant"
+Synonym,8120/0,"Transitional cell papilloma, benign"
+Synonym,8120/0,Transitional papilloma
+Synonym,8120/0,"Transitional cell papilloma, NOS"
+Synonym,8120/0,Papilloma of bladder
+Synonym,8120/2,Transitional cell carcinoma in situ
+Synonym,8120/3,"Urothelial carcinoma, NOS"
+Synonym,8121/0,"Schneiderian papilloma, NOS"
+Synonym,8121/0,"Sinonasal papilloma, NOS"
+Synonym,8121/0,"Sinonasal papilloma, fungiform"
+Synonym,8121/0,"Transitional cell papilloma, inverted, NOS"
+Synonym,8122/3,"Urothelial carcinoma, spindle cell"
+Synonym,8122/3,"Transitional cell carcinoma, spindle cell"
+Synonym,8122/3,"Transitional cell carcinoma, sarcomatoid"
+Synonym,8130/1,Papillary transitional cell neoplasm of low malignant potential
+Synonym,8130/2,"Papillary transitional cell carcinoma, non-invasive"
+Synonym,8130/3,Papillary urothelial carcinoma
+Synonym,8131/3,"Transitional cell carcinoma, micropapillary"
+Synonym,8140/1,"Bronchial adenoma, NOS"
+Synonym,8140/3,"Adenocarcinoma, usual type"
+Synonym,8141/3,Carcinoma with productive fibrosis
+Synonym,8141/3,Scirrhous carcinoma
+Synonym,8144/3,"Adenocarcinoma, enteric"
+Synonym,8144/3,"Carcinoma, intestinal type"
+Synonym,8144/3,"Mucinous carcinoma, intestinal type"
+Synonym,8145/3,"Adenocarcinoma, diffuse type"
+Synonym,8148/0,"Glandular intraepithelial neoplasia, grade I"
+Synonym,8148/0,"Glandular intraepithelial neoplasia, grade II"
+Synonym,8148/2,"Glandular intraepithelial neoplasia, grade III"
+Synonym,8148/2,"Flat intraepithelial neoplasia, high grade"
+Synonym,8148/2,"Biliary intraepithelial neoplasia, grade 3 (BilIN-3)"
+Synonym,8148/2,"Esophageal intraepithelial neoplasia, high grade"
+Synonym,8148/2,PIN III
+Synonym,8148/2,"Prostatic intraepithelial neoplasia, high grade"
+Synonym,8150/0,"Pancreatic endocrine tumor, benign"
+Synonym,8150/0,"Islet cell tumor, benign"
+Synonym,8150/3,"Pancreatic endocrine tumor, nonfunctioning"
+Synonym,8150/3,"Pancreatic endocrine tumor, NOS"
+Synonym,8151/3,Beta cell adenoma
+Synonym,8151/3,"Beta cell tumor, malignant"
+Synonym,8152/3,"Alpha cell tumor, NOS"
+Synonym,8152/3,PP/PYY producing tumor
+Synonym,8153/3,"G cell tumor, NOS"
+Synonym,8153/3,Gastrin cell tumor
+Synonym,8154/3,Mixed islet cell and exocrine adenocarcinoma
+Synonym,8154/3,Mixed acinar-neuroendocrine carcinoma
+Synonym,8154/3,Mixed ductal-neuroendocrine carcinoma
+Synonym,8156/3,"Somatostatin cell tumor, NOS"
+Synonym,8160/0,Cholangioma
+Synonym,8160/3,Bile duct adenocarcinoma
+Synonym,8160/3,Bile duct carcinoma
+Synonym,8163/0,Non-invasive pancreatobiliary papillary neoplasm with low grade dysplasia
+Synonym,8163/0,Non-invasive pancreatobiliary papillary neoplasm with low grade intraepithelial neoplasia
+Synonym,8163/2,Non-invasive pancreatobiliary papillary neoplasm with high grade dysplasia
+Synonym,8163/2,Non-invasive pancreatobiliary papillary neoplasm with high grade intraepithelial neoplasia
+Synonym,8163/3,"Adenocarcinoma, pancreatobiliary type"
+Synonym,8170/0,Hepatocellular adenoma
+Synonym,8170/0,"Hepatoma, benign"
+Synonym,8170/3,"Hepatoma, NOS"
+Synonym,8170/3,Hepatocarcinoma
+Synonym,8170/3,"Hepatoma, malignant"
+Synonym,8170/3,Liver cell carcinoma
+Synonym,8172/3,Sclerosing hepatic carcinoma
+Synonym,8173/3,"Hepatocellular carcinoma, sarcomatoid"
+Synonym,8180/3,Hepatocholangiocarcinoma
+Synonym,8180/3,Mixed hepatocellular and bile duct carcinoma
+Synonym,8190/3,Trabecular carcinoma
+Synonym,8200/3,"Cylindroma, NOS"
+Synonym,8200/3,"Adenocarcinoma, cylindroid"
+Synonym,8200/3,Adenocystic carcinoma
+Synonym,8201/2,"Ductal carcinoma in situ, cribriform type"
+Synonym,8201/3,"Ductal carcinoma, cribriform type"
+Synonym,8201/3,"Adenocarcinoma, cribriform comedo type"
+Synonym,8210/0,Polypoid adenoma
+Synonym,8210/2,"Adenocarcinoma in situ in polyp, NOS"
+Synonym,8210/2,"Carcinoma in situ in polyp, NOS"
+Synonym,8210/2,Adenocarcinoma in situ in polypoid adenoma
+Synonym,8210/2,Adenocarcinoma in situ in tubular adenoma
+Synonym,8210/2,Carcinoma in situ in adenomatous polyp
+Synonym,8210/3,"Adenocarcinoma in polyp, NOS"
+Synonym,8210/3,"Carcinoma in polyp, NOS"
+Synonym,8210/3,Adenocarcinoma in polypoid adenoma
+Synonym,8210/3,Adenocarcinoma in tubular adenoma
+Synonym,8210/3,Carcinoma in adenomatous polyp
+Synonym,8211/3,Tubular carcinoma
+Synonym,8213/0,Traditional serrated adenoma
+Synonym,8214/3,Parietal cell adenocarcinoma
+Synonym,8215/3,Adenocarcinoma of anal ducts
+Synonym,8220/0,"Adenomatosis, NOS"
+Synonym,8220/0,Familial polyposis coli
+Synonym,8230/2,"Intraductal carcinoma, solid type"
+Synonym,8230/3,"Solid adenocarcinoma, NOS"
+Synonym,8230/3,Solid adenocarcinoma with mucin formation
+Synonym,8240/3,"Carcinoid tumor, NOS"
+Synonym,8240/3,"Carcinoid, NOS"
+Synonym,8240/3,"Neuroendocrine carcinoma, low grade"
+Synonym,8240/3,"Neuroendocrine carcinoma, well differentiated"
+Synonym,8240/3,Typical carcinoid
+Synonym,8241/3,"Argentaffinoma, malignant"
+Synonym,8241/3,"Carcinoid tumor, argentaffin, malignant"
+Synonym,8241/3,EC cell carcinoid
+Synonym,8241/3,Serotonin producing carcinoid
+Synonym,8241/3,Serotonin producing tumor
+Synonym,8242/3,"ECL cell carcinoid, malignant"
+Synonym,8243/3,Mucinous carcinoid
+Synonym,8243/3,Mucocarcinoid tumor
+Synonym,8244/3,Combined carcinoid and adenocarcinoma
+Synonym,8244/3,Mixed carcinoid and adenocarcinoma
+Synonym,8244/3,Composite carcinoid
+Synonym,8244/3,MANEC
+Synonym,8244/3,Mixed carcinoid-adenocarcinoma
+Synonym,8246/3,Poorly differentiated neuroendocrine neoplasm
+Synonym,8247/3,Merkel cell tumor
+Synonym,8247/3,Primary cutaneous neuroendocrine carcinoma
+Synonym,8249/3,Atypical carcinoid tumor
+Synonym,8250/3,"Bronchiolo-alveolar adenocarcinoma, NOS"
+Synonym,8250/3,"Bronchiolo-alveolar carcinoma, NOS"
+Synonym,8250/3,Alveolar cell carcinoma
+Synonym,8250/3,Bronchiolar adenocarcinoma
+Synonym,8250/3,Bronchiolar carcinoma
+Synonym,8251/3,Alveolar carcinoma
+Synonym,8252/3,"Bronchiolo-alveolar carcinoma, Clara cell"
+Synonym,8252/3,"Bronchiolo-alveolar carcinoma, type II pneumocyte"
+Synonym,8253/3,"Bronchiolo-alveolar carcinoma, mucinous"
+Synonym,8253/3,"Bronchiolo-alveolar carcinoma, goblet cell type"
+Synonym,8254/3,"Bronchiolo-alveolar carcinoma, mixed mucinous and non-mucinous"
+Synonym,8254/3,"Bronchiolo-alveolar carcinoma, Clara cell and goblet cell type"
+Synonym,8254/3,"Bronchiolo-alveolar carcinoma, indeterminate type"
+Synonym,8254/3,"Bronchiolo-alveolar carcinoma, type II pneumocyte and goblet cell type"
+Synonym,8255/3,Adenocarcinoma combined with other types of carcinoma
+Synonym,8263/0,Villoglandular adenoma
+Synonym,8263/0,Tubulo-papillary adenoma
+Synonym,8263/3,Tubulopapillary adenocarcinoma
+Synonym,8270/3,Chromophobe adenocarcinoma
+Synonym,8271/0,Prolactinoma
+Synonym,8280/0,Eosinophil adenoma
+Synonym,8280/3,Acidophil adenocarcinoma
+Synonym,8280/3,Eosinophil adenocarcinoma
+Synonym,8280/3,Eosinophil carcinoma
+Synonym,8290/0,Oncocytic adenoma
+Synonym,8290/0,Oncocytoma
+Synonym,8290/3,Oncocytic adenocarcinoma
+Synonym,8290/3,Oncocytic carcinoma
+Synonym,8300/0,Mucoid cell adenoma
+Synonym,8300/3,Basophil adenocarcinoma
+Synonym,8300/3,Mucoid cell adenocarcinoma
+Synonym,8310/3,Clear cell carcinoma
+Synonym,8312/3,Renal cell adenocarcinoma
+Synonym,8312/3,Grawitz tumor
+Synonym,8312/3,Hypernephroma
+Synonym,8313/0,Clear cell cystadenofibroma
+Synonym,8313/1,"Clear cell tumor, atypical proliferative"
+Synonym,8313/1,Clear cell cystic tumor of borderline malignancy
+Synonym,8313/1,Clear cell cystadenofibroma of borderline malignancy
+Synonym,8313/3,Clear cell cystadenocarcinofibroma
+Synonym,8315/3,Glycogen-rich clear cell carcinoma
+Synonym,8317/3,Chromophobe cell renal carcinoma
+Synonym,8318/3,"Renal cell carcinoma, spindle cell"
+Synonym,8319/3,Bellini duct carcinoma
+Synonym,8319/3,"Renal carcinoma, collecting duct type"
+Synonym,8320/3,Granular cell adenocarcinoma
+Synonym,8322/3,Water-clear cell carcinoma
+Synonym,8324/0,Adenolipoma
+Synonym,8330/3,"Follicular adenocarcinoma, NOS"
+Synonym,8331/3,"Follicular carcinoma, well differentiated"
+Synonym,8332/3,"Follicular carcinoma, trabecular"
+Synonym,8332/3,"Follicular carcinoma, moderately differentiated"
+Synonym,8333/0,Fetal adenoma
+Synonym,8334/0,Colloid adenoma
+Synonym,8335/1,"Follicular carcinoma, encapsulated "
+Synonym,8336/1,Hyalinizing trabecular adenoma
+Synonym,8337/3,Insular carcinoma
+Synonym,8340/3,"Papillary adenocarcinoma, follicular variant"
+Synonym,8342/3,"Papillary carcinoma, oxyphilic cell"
+Synonym,8344/3,"Papillary carcinoma, tall cell"
+Synonym,8345/3,C cell carcinoma
+Synonym,8345/3,Parafollicular cell carcinoma
+Synonym,8350/3,Nonencapsulated sclerosing adenocarcinoma
+Synonym,8350/3,Nonencapsulated sclerosing tumor
+Synonym,8360/1,Endocrine adenomatosis
+Synonym,8361/0,Juxtaglomerular cell tumor
+Synonym,8361/0,Reninoma
+Synonym,8370/0,"Adrenal cortical tumor, NOS"
+Synonym,8370/0,"Adrenal cortical tumor, benign"
+Synonym,8370/3,Adrenal cortical adenocarcinoma
+Synonym,8370/3,"Adrenal cortical tumor, malignant"
+Synonym,8372/0,Black adenoma
+Synonym,8372/0,Pigmented adenoma
+Synonym,8380/0,"Endometrioid cystadenoma, NOS"
+Synonym,8380/1,"Endometrioid tumor, borderline"
+Synonym,8380/1,Atypical proliferative endometrioid tumor
+Synonym,8380/1,"Endometrioid cystadenoma, borderline malignancy"
+Synonym,8380/1,Endometrioid tumor of low malignant potential
+Synonym,8380/2,Atypical hyperplasia of the endometrium
+Synonym,8380/3,"Endometrioid carcinoma, NOS"
+Synonym,8381/0,"Endometrioid cystadenofibroma, NOS"
+Synonym,8381/1,"Endometrioid cystadenofibroma, borderline malignancy"
+Synonym,8381/3,"Endometrioid cystadenofibroma, malignant"
+Synonym,8390/0,"Adnexal tumor, benign"
+Synonym,8390/0,"Skin appendage tumor, benign"
+Synonym,8390/3,Skin appendage carcinoma
+Synonym,8390/3,Adnexal carcinoma
+Synonym,8391/0,Fibrofolliculoma
+Synonym,8391/0,Perifollicular fibroma
+Synonym,8391/0,Trichodiscoma
+Synonym,8400/0,"Syringadenoma, NOS"
+Synonym,8400/0,"Sweat gland tumor, benign"
+Synonym,8400/3,Sweat gland carcinoma
+Synonym,8400/3,"Sweat gland tumor, malignant"
+Synonym,8401/0,Apocrine cystadenoma
+Synonym,8401/3,Apocrine carcinoma
+Synonym,8402/0,Nodular hidradenoma
+Synonym,8402/3,"Nodular hidradenoma, malignant"
+Synonym,8403/0,Eccrine spiradenoma
+Synonym,8404/0,Hidrocystadenoma
+Synonym,8404/0,Eccrine cystadenoma
+Synonym,8405/0,Hidradenoma papilliferum
+Synonym,8406/0,Papillary syringadenoma
+Synonym,8406/0,Papillary syringocystadenoma
+Synonym,8407/0,Syringomatous adenoma of nipple
+Synonym,8407/0,Infiltrating syringomatous adenoma of nipple
+Synonym,8407/3,Sclerosing sweat duct carcinoma
+Synonym,8407/3,Syringomatous carcinoma
+Synonym,8408/3,Aggressive digital papillary adenoma
+Synonym,8408/3,Eccrine papillary adenocarcinoma
+Synonym,8409/3,"Eccrine poroma, malignant"
+Synonym,8410/3,Sebaceous adenocarcinoma
+Synonym,8420/3,Ceruminous carcinoma
+Synonym,8440/0,"Cystoma, NOS"
+Synonym,8441/0,Serous cystoma
+Synonym,8441/0,"Papillary serous cystadenoma, NOS"
+Synonym,8441/3,"Serous cystadenocarcinoma, NOS"
+Synonym,8441/3,"Serous adenocarcinoma, NOS"
+Synonym,8441/3,"Serous papillary adenocarcinoma, NOS"
+Synonym,8441/3,Papillary serous cystadenocarcinoma
+Synonym,8441/3,Papillary serous adenocarcinoma
+Synonym,8441/3,Serous surface papillary carcinoma
+Synonym,8442/1,"Serous tumor, atypical proliferative"
+Synonym,8442/1,"Serous cystadenoma, borderline malignancy"
+Synonym,8442/1,"Serous tumor, NOS, of low malignant potential"
+Synonym,8442/1,Serous papillary cystic tumor of borderline malignancy
+Synonym,8442/1,Atypical proliferative papillary serous tumor
+Synonym,8442/1,"Papillary serous cystadenoma, borderline malignancy"
+Synonym,8442/1,Papillary serous tumor of low malignant potential
+Synonym,8442/1,Serous surface papillary tumor of borderline malignancy
+Synonym,8450/3,Papillocystic adenocarcinoma
+Synonym,8452/1,Papillary cystic tumor
+Synonym,8452/1,Solid and cystic tumor
+Synonym,8452/1,Solid and papillary epithelial neoplasm
+Synonym,8453/0,Intraductal Papillary mucinous neoplasm with low grade dysplasia
+Synonym,8453/0,Intraductal Papillary mucinous neoplasm with moderate dysplasia
+Synonym,8460/2,"Serous carcinoma, non invasive, low grade"
+Synonym,8470/0,"Papillary mucinous cystadenoma, NOS"
+Synonym,8470/0,"Papillary pseudomucinous cystadenoma, NOS"
+Synonym,8470/0,"Pseudomucinous cystadenoma, NOS"
+Synonym,8470/0,Mucinous cystoma
+Synonym,8470/2,Mucinous cystic neoplasm with high grade intraepithelial neoplasia
+Synonym,8470/3,"Pseudomucinous cystadenocarcinoma, NOS"
+Synonym,8470/3,Pseudomucinous adenocarcinoma
+Synonym,8470/3,Mucinous cystic neoplasm with an associated invasive carcinoma
+Synonym,8470/3,Papillary mucinous cystadenocarcinoma
+Synonym,8470/3,Papillary pseudomucinous cystadenocarcinoma
+Synonym,8472/1,Mucinous borderline tumor
+Synonym,8472/1,"Mucinous tumor, NOS, of low malignant potential"
+Synonym,8472/1,Atypical proliferative mucinous tumor
+Synonym,8472/1,"Mucinous cystadenoma, borderline malignancy"
+Synonym,8472/1,"Pseudomucinous cystadenoma, borderline malignancy"
+Synonym,8472/1,"Papillary mucinous cystadenoma, borderline malignancy"
+Synonym,8472/1,"Papillary pseudomucinous cystadenoma, borderline malignancy"
+Synonym,8472/1,Papillary mucinous tumor of low malignant potential
+Synonym,8474/1,"Seromucinous tumor, atypical proliferative"
+Synonym,8480/3,"Acinar adenocarcinoma, mucinous variant"
+Synonym,8480/3,Colloid adenocarcinoma
+Synonym,8480/3,Colloid carcinoma
+Synonym,8480/3,Gelatinous adenocarcinoma
+Synonym,8480/3,Gelatinous carcinoma
+Synonym,8480/3,Mucinous carcinoma
+Synonym,8480/3,Mucoid adenocarcinoma
+Synonym,8480/3,Mucoid carcinoma
+Synonym,8480/3,Mucous adenocarcinoma
+Synonym,8480/3,Mucous carcinoma
+Synonym,8481/3,Mucin-producing carcinoma
+Synonym,8481/3,Mucin-secreting adenocarcinoma
+Synonym,8481/3,Mucin-secreting carcinoma
+Synonym,8482/3,"Mucinous adenocarcinoma, endocervical type"
+Synonym,8490/3,Signet ring cell adenocarcinoma
+Synonym,8490/3,"Acinar adenocarcinoma, signet ring-like variant"
+Synonym,8490/3,"Mucinous carcinoma, signet ring cell type"
+Synonym,8500/2,"Intraductal adenocarcinoma, noninfiltrating, NOS"
+Synonym,8500/2,"Intraductal carcinoma, NOS"
+Synonym,8500/2,"DCIS, NOS"
+Synonym,8500/2,DIN 3
+Synonym,8500/2,Ductal intraepithelial neoplasia 3
+Synonym,8500/3,Invasive breast carcinoma of no special type
+Synonym,8500/3,"Duct adenocarcinoma, NOS"
+Synonym,8500/3,"Duct carcinoma, NOS"
+Synonym,8500/3,"Ductal carcinoma, NOS"
+Synonym,8500/3,Duct cell carcinoma
+Synonym,8500/3,Infiltrating duct adenocarcinoma
+Synonym,8501/2,"Ductal carcinoma in situ, comedo type"
+Synonym,8501/2,"DCIS, comedo type"
+Synonym,8503/0,"Duct adenoma, NOS"
+Synonym,8503/0,Ductal papilloma
+Synonym,8503/0,Intracystic papillary neoplasm with intermediate grade intraepithelial neoplasia
+Synonym,8503/0,Intraglandular papillary neoplasm with low grade intraepithelial neoplasia
+Synonym,8503/0,Intraductal papillary neoplasm with intermediate grade neoplasia
+Synonym,8503/2,"Intraductal papillary adenocarcinoma, NOS"
+Synonym,8503/2,"Intraductal papillary carcinoma, NOS"
+Synonym,8503/2,"DCIS, papillary"
+Synonym,8503/2,"Ductal carcinoma in situ, papillary"
+Synonym,8503/2,Noninfiltrating intraductal papillary carcinoma
+Synonym,8503/2,Intracystic papillary neoplasm with high grade intraepithelial neoplasia
+Synonym,8503/2,Intracystic papillary tumor with high grade dysplasia
+Synonym,8503/2,Intracystic papillary tumor with high grade intraepithelial neoplasia
+Synonym,8503/2,Intraductal papillary neoplasm with high grade dysplasia
+Synonym,8503/2,Intraductal papillary tumor with high grade dysplasia
+Synonym,8503/2,Intraductal papillary tumor with high grade intraepithelial neoplasia
+Synonym,8503/3,Infiltrating papillary adenocarcinoma
+Synonym,8503/3,Infiltrating and papillary adenocarcinoma
+Synonym,8503/3,Intracystic papillary neoplasm with associated invasive carcinoma
+Synonym,8504/0,Intracystic papilloma
+Synonym,8504/2,Noninfiltrating intracystic carcinoma
+Synonym,8504/2,Encysted papillary carcinoma
+Synonym,8504/2,Intracystic papillary carcinoma
+Synonym,8504/2,"Intracystic carcinoma, NOS"
+Synonym,8504/2,Intracystic papillary adenocarcinoma
+Synonym,8504/3,Encysted papillary carcinoma with invasion
+Synonym,8504/3,Intracystic papillary carcinoma with invasion
+Synonym,8505/0,Diffuse intraductal papillomatosis
+Synonym,8506/0,Subareolar duct papillomatosis
+Synonym,8507/2,"Ductal carcinoma in situ, micropapillary"
+Synonym,8507/3,Micropapillary carcinoma of breast
+Synonym,8519/2,"LCIS, pleomorphic"
+Synonym,8520/2,"LCIS, NOS"
+Synonym,8520/2,"Lobular carcinoma, noninfiltrating"
+Synonym,8520/2,"Lobular carcinoma in situ, classic"
+Synonym,8520/3,"Infiltrating lobular carcinoma, NOS"
+Synonym,8520/3,Lobular adenocarcinoma
+Synonym,8522/3,Lobular and ductal carcinoma
+Synonym,8525/3,Polymorphous carcinoma
+Synonym,8525/3,Terminal duct adenocarcinoma
+Synonym,8530/3,Inflammatory adenocarcinoma
+Synonym,8540/3,Paget disease of breast
+Synonym,8540/3,Paget disease of nipple
+Synonym,8550/0,Acinar adenoma
+Synonym,8550/0,Acinic cell adenoma
+Synonym,8550/1,Acinic cell tumor
+Synonym,8550/3,"Acinar adenocarcinoma, NOS"
+Synonym,8550/3,Acinar carcinoma
+Synonym,8550/3,Acinic cell adenocarcinoma
+Synonym,8560/0,Tubulosquamous polyp
+Synonym,8560/3,Mixed adenocarcinoma and epidermoid carcinoma
+Synonym,8560/3,Mixed adenocarcinoma and squamous cell carcinoma
+Synonym,8561/0,Papillary cystadenoma lymphomatosum
+Synonym,8561/0,Warthin tumor
+Synonym,8570/3,Adenoacanthoma
+Synonym,8571/3,Adenocarcinoma with cartilaginous metaplasia
+Synonym,8571/3,Adenocarcinoma with chondroid differentiation
+Synonym,8571/3,Adenocarcinoma with osseous metaplasia
+Synonym,8572/3,"Acinar adenocarcinoma, sarcomatoid variant"
+Synonym,8573/3,Carcinoma with apocrine metaplasia
+Synonym,8574/3,Carcinoma with neuroendocrine differentiation
+Synonym,8574/3,Adenocarcinoma admixed with neuroendocrine carcinoma
+Synonym,8576/3,Hepatoid carcinoma
+Synonym,8581/3,"Thymoma, medullary"
+Synonym,8581/3,"Thymoma, spindle cell"
+Synonym,8582/3,"Thymoma, mixed type"
+Synonym,8583/3,"Thymoma, lymphocyte-rich"
+Synonym,8583/3,"Thymoma, lymphocytic"
+Synonym,8583/3,"Thymoma, organoid"
+Synonym,8583/3,"Thymoma, predominantly cortical"
+Synonym,8584/3,"Thymoma, cortical"
+Synonym,8585/3,"Thymoma, atypical"
+Synonym,8585/3,"Thymoma, epithelial"
+Synonym,8585/3,Well differentiated thymic carcinoma
+Synonym,8586/3,"Thymoma, type C"
+Synonym,8588/3,SETTLE
+Synonym,8588/3,Spindle epithelial tumor with thymus-like differentiation
+Synonym,8589/3,Carcinoma showing thymus-like element
+Synonym,8589/3,Carcinoma showing thymus-like differentiation
+Synonym,8589/3,CASTLE
+Synonym,8590/1,"Gonadal stromal tumor, NOS"
+Synonym,8590/1,"Sex cord tumor, NOS"
+Synonym,8590/1,"Sex cord-stromal tumor, NOS"
+Synonym,8590/1,Ovarian stromal tumor
+Synonym,8590/1,Testicular stromal tumor
+Synonym,8592/1,"Sex cord-gonadal stromal tumor, mixed"
+Synonym,8600/0,Theca cell tumor
+Synonym,8610/0,Luteinoma
+Synonym,8620/1,"Granulosa cell tumor of testis, NOS"
+Synonym,8621/1,Theca cell-granulosa cell tumor
+Synonym,8630/0,"Arrhenoblastoma, benign"
+Synonym,8630/1,"Arrhenoblastoma, NOS"
+Synonym,8630/3,"Arrhenoblastoma, malignant"
+Synonym,8631/1,"Sertoli-Leydig cell tumor, moderately differentiated"
+Synonym,8634/1,"Sertoli-Leydig cell tumor, moderately differentiated, with heterologous elements"
+Synonym,8640/1,"Tubular androblastoma, NOS"
+Synonym,8640/1,Pick tubular adenoma
+Synonym,8640/1,Sertoli cell adenoma
+Synonym,8640/1,Testicular adenoma
+Synonym,8641/0,Folliculome lipidique
+Synonym,8641/0,Lipid-rich Sertoli cell tumor
+Synonym,8641/0,Tubular androblastoma with lipid storage
+Synonym,8650/1,"Interstitial cell tumor, NOS"
+Synonym,8650/3,"Interstitial cell tumor, malignant"
+Synonym,8660/0,Hilar cell tumor
+Synonym,8670/0,"Steroid cell tumor, NOS"
+Synonym,8670/0,Lipoid cell tumor of ovary
+Synonym,8690/3,"Glomus jugulare tumor, NOS"
+Synonym,8690/3,Jugular paraganglioma
+Synonym,8690/3,Jugulotympanic paraganglioma
+Synonym,8691/3,Aortic body paraganglioma
+Synonym,8691/3,Aorticopulmonary paraganglioma
+Synonym,8692/3,Carotid body tumor
+Synonym,8700/3,Adrenal medullary paraganglioma
+Synonym,8700/3,Chromaffin paraganglioma
+Synonym,8700/3,Chromaffin tumor
+Synonym,8700/3,Chromaffinoma
+Synonym,8700/3,Pheochromoblastoma
+Synonym,8710/3,Glomoid sarcoma
+Synonym,8714/0,"PEComa, benign"
+Synonym,8714/3,"PEComa, malignant"
+Synonym,8720/0,"Nevus, NOS"
+Synonym,8720/0,Melanocytic nevus
+Synonym,8720/3,"Melanoma, NOS"
+Synonym,8723/0,Regressing nevus
+Synonym,8726/0,"Melanocytoma, eyeball"
+Synonym,8730/0,Achromic nevus
+Synonym,8740/0,Intraepidermal nevus
+Synonym,8740/0,Junction nevus
+Synonym,8742/0,Lentigo simplex
+Synonym,8742/2,"Hutchinson melanotic freckle, NOS"
+Synonym,8742/3,Malignant melanoma in Hutchinson melanotic freckle
+Synonym,8744/3,"Acral lentiginous melanoma, malignant"
+Synonym,8750/0,Intradermal nevus
+Synonym,8750/0,Stromal nevus
+Synonym,8760/0,Dermal and epidermal nevus
+Synonym,8761/3,Malignant melanoma in giant pigmented nevus
+Synonym,8761/3,Malignant melanoma in congenital melanocytic nevus
+Synonym,8762/1,Proliferative nodule in congenital melanocytic nevus
+Synonym,8770/0,Juvenile melanoma
+Synonym,8770/0,Juvenile nevus
+Synonym,8770/0,Spitz nevus
+Synonym,8770/0,Pigmented spindle cell Spitz nevus
+Synonym,8770/3,Spitz melanoma
+Synonym,8770/3,Spitzoid melanoma
+Synonym,8780/0,Jadassohn blue nevus
+Synonym,8780/1,"Blue nevus, epithelioid"
+Synonym,8780/3,Melanoma arising in blue nevus
+Synonym,8800/3,"Mesenchymal tumor, malignant"
+Synonym,8800/3,Soft tissue sarcoma
+Synonym,8800/3,"Soft tissue tumor, malignant"
+Synonym,8801/3,"Spindle cell sarcoma, undifferentiated"
+Synonym,8802/3,Pleomorphic cell sarcoma
+Synonym,8802/3,"Pleomorphic cell sarcoma, undifferentiated"
+Synonym,8802/3,Pleomorphic sarcoma
+Synonym,8803/3,"Round cell sarcoma, NOS"
+Synonym,8803/3,"Round cell sarcoma, undifferentiated"
+Synonym,8804/3,Epithelioid cell sarcoma
+Synonym,8811/0,"Myxofibroma, NOS"
+Synonym,8811/0,Myxoid fibroma
+Synonym,8813/1,Superficial fibromatosis
+Synonym,8814/3,Congenital fibrosarcoma
+Synonym,8815/0,"Hemangiopericytoma, benign"
+Synonym,8815/1,"Hemangiopericytoma, NOS"
+Synonym,8815/1,Localized fibrous tumor
+Synonym,8815/3,"Hemangiopericytoma, malignant"
+Synonym,8821/1,Desmoid type fibromatosis
+Synonym,8821/1,"Desmoid, NOS"
+Synonym,8821/1,"Desmoid tumor, NOS"
+Synonym,8821/1,Extra-abdominal desmoid
+Synonym,8821/1,Invasive fibroma
+Synonym,8822/1,Abdominal desmoid
+Synonym,8822/1,Mesenteric fibromatosis
+Synonym,8822/1,Retroperitoneal fibromatosis
+Synonym,8824/1,Infantile myofibromatosis
+Synonym,8825/1,Inflammatory myofibroblastic tumor
+Synonym,8827/1,Congenital peribronchial myofibroblastic tumor
+Synonym,8830/0,"Fibrous histiocytoma, NOS"
+Synonym,8830/0,"Fibroxanthoma, NOS"
+Synonym,8830/0,Xanthofibroma
+Synonym,8830/1,Atypical fibroxanthoma
+Synonym,8830/3,Undifferentiated high grade pleomorphic sarcoma of bone
+Synonym,8830/3,"Fibroxanthoma, malignant"
+Synonym,8831/0,Deep benign fibrous histiocytoma
+Synonym,8831/0,Reticulohistocytosis
+Synonym,8832/0,"Cutaneous histiocytoma, NOS"
+Synonym,8832/0,Dermatofibroma lenticulare
+Synonym,8832/0,Sclerosing hemangioma
+Synonym,8832/0,Subepidermal nodular fibrosis
+Synonym,8832/1,"Dermatofibrosarcoma, NOS"
+Synonym,8832/3,"Dermatofibrosarcoma, sarcomatous"
+Synonym,8833/1,Bednar tumor
+Synonym,8850/1,Atypical lipoma
+Synonym,8850/1,"Liposarcoma, well differentiated, superficial"
+Synonym,8850/3,Fibroliposarcoma
+Synonym,8851/3,Lipoma-like liposarcoma
+Synonym,8851/3,"Liposarcoma, differentiated"
+Synonym,8852/0,Myxolipoma
+Synonym,8852/3,Myxoliposarcoma
+Synonym,8880/0,Brown fat tumor
+Synonym,8880/0,Fetal fat cell lipoma
+Synonym,8881/0,"Fetal lipoma, NOS"
+Synonym,8881/0,Fetal lipomatosis
+Synonym,8881/0,Lipoblastoma
+Synonym,8890/0,Fibroid uterus
+Synonym,8890/0,Fibromyoma
+Synonym,8890/0,Leiomyofibroma
+Synonym,8890/0,Lipomatous leiomyoma
+Synonym,8890/0,Dissecting leiomyoma
+Synonym,8890/1,Intravenous leiomyomatosis
+Synonym,8891/0,Leiomyoblastoma
+Synonym,8893/0,Atypical leiomyoma
+Synonym,8893/0,Pleomorphic leiomyoma
+Synonym,8893/0,Symplastic leiomyoma
+Synonym,8894/0,Angiomyoma
+Synonym,8894/0,Vascular leiomyoma
+Synonym,8897/1,"Smooth muscle tumor, atypical"
+Synonym,8900/3,Rhabdosarcoma
+Synonym,8901/3,"Rhabdomyosarcoma, pleomorphic type"
+Synonym,8904/0,Adult rhabdomyoma
+Synonym,8910/3,"Rhabdomyosarcoma, embryonal type"
+Synonym,8910/3,Botryoid sarcoma
+Synonym,8912/3,Sclerosing rhabdomyosarcoma
+Synonym,8912/3,"Rhabdomyosarcoma, spindle cell/sclerosing type"
+Synonym,8921/3,Rhabdomyosarcoma with ganglionic differentiation
+Synonym,8930/3,"Endometrial sarcoma, NOS"
+Synonym,8930/3,"Endometrioid stromal sarcoma, high grade"
+Synonym,8931/3,Endolymphatic stromal myosis
+Synonym,8931/3,"Endometrioid stromal sarcoma, low grade"
+Synonym,8931/3,Endometrial stromatosis
+Synonym,8931/3,Stromal endometriosis
+Synonym,8931/3,"Stromal myosis, NOS"
+Synonym,8936/3,"GIST, malignant"
+Synonym,8936/3,Gastrointestinal stromal sarcoma
+Synonym,8936/3,GANT
+Synonym,8940/0,"Mixed tumor, NOS"
+Synonym,8940/0,"Mixed tumor, salivary gland type, NOS"
+Synonym,8940/3,"Mixed tumor, salivary gland type, malignant"
+Synonym,8941/3,Carcinoma in pleomorphic adenoma
+Synonym,8959/3,Malignant multilocular cystic nephroma
+Synonym,8960/3,"Nephroma, NOS"
+Synonym,8960/3,Wilms tumor
+Synonym,8963/3,Malignant rhabdoid tumor
+Synonym,8963/3,Rhabdoid sarcoma
+Synonym,8966/0,Renomedullary fibroma
+Synonym,8966/0,Medullary fibroma
+Synonym,8970/3,Embryonal hepatoma
+Synonym,8972/3,Pneumoblastoma
+Synonym,8982/0,Myoepithelial adenoma
+Synonym,8982/0,Myoepithelial tumor
+Synonym,8982/0,Ectomesenchymal chondromyxoid tumor
+Synonym,8982/3,Malignant myoepithelioma
+Synonym,8982/3,"Myoepithelioma, infiltrating"
+Synonym,8983/3,Malignant adenomyoepithelioma
+Synonym,8990/0,"Phosphaturic mesenchymal tumor, NOS"
+Synonym,8990/1,Mixed mesenchymal tumor
+Synonym,8990/3,Mixed mesenchymal sarcoma
+Synonym,9000/1,Borderline Brenner tumor
+Synonym,9000/1,"Brenner tumor, atypical proliferative"
+Synonym,9000/1,"Brenner tumor, proliferating"
+Synonym,9013/0,Nephrogenic adenofibroma
+Synonym,9014/3,Malignant serous adenofibroma
+Synonym,9014/3,Malignant serous cystadenofibroma
+Synonym,9015/3,Malignant mucinous adenofibroma
+Synonym,9015/3,Malignant mucinous cystadenofibroma
+Synonym,9020/0,"Cystosarcoma phyllodes, benign"
+Synonym,9020/1,"Cystosarcoma phyllodes, NOS"
+Synonym,9020/1,"Phyllodes tumor, NOS"
+Synonym,9020/3,"Cystosarcoma phyllodes, malignant"
+Synonym,9040/3,"Synovioma, NOS"
+Synonym,9040/3,"Synovioma, malignant"
+Synonym,9041/3,"Synovial sarcoma, monophasic fibrous"
+Synonym,9050/3,"Mesothelioma, NOS"
+Synonym,9051/3,"Fibrous mesothelioma, NOS"
+Synonym,9051/3,Desmoplastic mesothelioma
+Synonym,9051/3,Sarcomatoid mesothelioma
+Synonym,9051/3,Spindled mesothelioma
+Synonym,9052/0,Mesothelial papilloma
+Synonym,9052/3,"Epithelioid mesothelioma, NOS"
+Synonym,9053/3,"Mesothelioma, biphasic, NOS"
+Synonym,9055/0,Cystic mesothelioma
+Synonym,9055/0,Multicystic mesothelioma
+Synonym,9062/3,Seminoma with high mitotic index
+Synonym,9063/3,Spermatocytoma
+Synonym,9063/3,Spermatocytic tumor
+Synonym,9064/2,Intratubular germ cell neoplasia
+Synonym,9064/2,Germ cell neoplasia in situ
+Synonym,9064/3,"Germ cell tumor, NOS"
+Synonym,9070/3,Embryonal adenocarcinoma
+Synonym,9071/3,"Embryonal carcinoma, infantile"
+Synonym,9071/3,"Yolk sac tumor, pre-pubertal type"
+Synonym,9071/3,Endodermal sinus tumor
+Synonym,9071/3,Orchioblastoma
+Synonym,9071/3,Polyvesicular vitelline tumor
+Synonym,9072/3,"Embryonal carcinoma, polyembryonal type"
+Synonym,9073/1,Gonocytoma
+Synonym,9080/0,"Adult teratoma, NOS"
+Synonym,9080/0,"Cystic teratoma, NOS"
+Synonym,9080/0,Adult cystic teratoma
+Synonym,9080/0,"Mature teratoma, NOS"
+Synonym,9080/0,"Teratoma, differentiated"
+Synonym,9080/1,Solid teratoma
+Synonym,9080/3,Embryonal teratoma
+Synonym,9080/3,"Teratoblastoma, malignant"
+Synonym,9080/3,"Immature teratoma, NOS"
+Synonym,9081/3,Mixed embryonal carcinoma and teratoma
+Synonym,9082/3,"Malignant teratoma, anaplastic"
+Synonym,9084/0,"Dermoid, NOS"
+Synonym,9084/0,"Teratoma, mature, prepubertal type"
+Synonym,9084/3,Teratoma with somatic type malignancies
+Synonym,9084/3,Dermoid cyst with malignant transformation
+Synonym,9084/3,Dermoid cyst with secondary tumor
+Synonym,9091/1,Struma ovarii and carcinoid
+Synonym,9100/0,Complete hydatidiform mole
+Synonym,9100/0,Hydatid mole
+Synonym,9100/1,"Invasive mole, NOS"
+Synonym,9100/1,"Chorioadenoma, NOS"
+Synonym,9100/1,Chorioadenoma destruens
+Synonym,9100/1,Malignant hydatidiform mole
+Synonym,9100/3,Chorioepithelioma
+Synonym,9100/3,Chorionepithelioma
+Synonym,9101/3,Choriocarcinoma combined with embryonal carcinoma
+Synonym,9101/3,Choriocarcinoma combined with teratoma
+Synonym,9110/0,Mesonephric adenoma
+Synonym,9110/0,Wolffian duct adenoma
+Synonym,9110/1,Wolffian duct tumor
+Synonym,9110/1,"Mesonephric tumor, NOS"
+Synonym,9110/3,"Mesonephroma, NOS"
+Synonym,9110/3,Mesonephric adenocarcinoma
+Synonym,9110/3,Wolffian duct carcinoma
+Synonym,9120/0,"Angioma, NOS"
+Synonym,9120/0,Chorioangioma
+Synonym,9120/3,Angiosarcoma
+Synonym,9123/0,Arteriovenous hemangioma
+Synonym,9125/0,Histiocytoid hemangioma
+Synonym,9130/1,Angioendothelioma
+Synonym,9130/3,Hemangioendothelial sarcoma
+Synonym,9131/0,Hemangioma simplex
+Synonym,9131/0,Infantile hemangioma
+Synonym,9131/0,Juvenile hemangioma
+Synonym,9131/0,Plexiform hemangioma
+Synonym,9132/0,Intramuscular angioma
+Synonym,9133/3,"Epithelioid hemangioendothelioma, malignant"
+Synonym,9135/1,Endovascular papillary angioendothelioma
+Synonym,9135/1,Dabska tumor
+Synonym,9136/1,Spindle cell angioendothelioma
+Synonym,9140/3,Multiple hemorrhagic sarcoma
+Synonym,9142/0,Verrucous venous malformation
+Synonym,9160/0,Fibrous papule of nose
+Synonym,9160/0,Involuting nevus
+Synonym,9160/0,Juvenile angiofibroma
+Synonym,9161/0,Tufted hemangioma
+Synonym,9161/1,Angioblastoma
+Synonym,9170/0,"Lymphangioendothelioma, NOS"
+Synonym,9170/3,Lymphangioendothelial sarcoma
+Synonym,9170/3,"Lymphangioendothelioma, malignant"
+Synonym,9173/0,"Hygroma, NOS"
+Synonym,9173/0,Cystic hygroma
+Synonym,9174/1,Lymphangiomyomatosis
+Synonym,9180/3,"Osteogenic sarcoma, NOS"
+Synonym,9180/3,Osteoblastic sarcoma
+Synonym,9180/3,Osteochondrosarcoma
+Synonym,9182/3,Osteofibrosarcoma
+Synonym,9184/3,Secondary osteosarcoma
+Synonym,9185/3,Round cell osteosarcoma
+Synonym,9186/3,Conventional central osteosarcoma
+Synonym,9186/3,Medullary osteosarcoma
+Synonym,9187/3,Low grade intramedullary osteosarcoma
+Synonym,9187/3,Intraosseous low grade osteosarcoma
+Synonym,9192/3,Juxtacortical osteosarcoma
+Synonym,9200/0,Giant osteoid osteoma
+Synonym,9210/0,Cartilaginous exostosis
+Synonym,9210/0,Ecchondroma
+Synonym,9210/0,Osteocartilaginous exostosis
+Synonym,9210/1,Ecchondrosis
+Synonym,9222/1,"Chondrosarcoma, grade 1"
+Synonym,9230/1,Chondromatous giant cell tumor
+Synonym,9230/1,Codman tumor
+Synonym,9250/1,"Osteoclastoma, NOS"
+Synonym,9250/3,Giant cell sarcoma of bone
+Synonym,9250/3,"Osteoclastoma, malignant"
+Synonym,9252/0,Fibrous histiocytoma of tendon sheath
+Synonym,9252/0,"Giant cell tumor of tendon sheath, NOS"
+Synonym,9252/1,Pigmented villonodular synovitis
+Synonym,9252/3,"Giant cell tumor of tendon sheath, malignant"
+Synonym,9262/0,Fibro-osteoma
+Synonym,9262/0,Osteofibroma
+Synonym,9270/3,Ameloblastic carcinoma
+Synonym,9270/3,Odontogenic carcinoma
+Synonym,9270/3,Odontogenic sarcoma
+Synonym,9270/3,Primary intraosseous carcinoma
+Synonym,9271/0,Dentinoma
+Synonym,9272/0,Periapical cemental dysplasia
+Synonym,9272/0,Periapical cemento-osseous dysplasia
+Synonym,9275/0,Florid osseous dysplasia
+Synonym,9290/0,Fibroameloblastic odontoma
+Synonym,9290/3,Ameloblastic fibro-odontosarcoma
+Synonym,9290/3,Ameloblastic fibrodentinosarcoma
+Synonym,9300/0,Adenoameloblastoma
+Synonym,9302/0,Odontogenic ghost cell tumor
+Synonym,9310/0,"Adamantinoma, NOS"
+Synonym,9310/3,"Ameloblastoma, malignant"
+Synonym,9310/3,"Adamantinoma, malignant"
+Synonym,9320/0,Odontogenic myxofibroma
+Synonym,9321/0,Central odontogenic fibroma
+Synonym,9330/3,Ameloblastic sarcoma
+Synonym,9330/3,Odontogenic fibrosarcoma
+Synonym,9340/0,Pindborg tumor
+Synonym,9341/3,Clear cell odontogenic tumor
+Synonym,9350/1,Rathke pouch tumor
+Synonym,9362/3,Mixed pineocytoma-pineoblastoma
+Synonym,9363/0,Melanoameloblastoma
+Synonym,9363/0,Melanotic progonoma
+Synonym,9363/0,Retinal anlage tumor
+Synonym,9364/3,Peripheral neuroectodermal tumor
+Synonym,9364/3,PPNET
+Synonym,9380/3,"Glioma, NOS"
+Synonym,9382/3,Mixed glioma
+Synonym,9382/3,Anaplastic oligoastrocytoma
+Synonym,9383/1,"Subependymal astrocytoma, NOS"
+Synonym,9383/1,Subependymal glioma
+Synonym,9390/3,"Choroid plexus papilloma, anaplastic"
+Synonym,9390/3,"Choroid plexus papilloma, malignant"
+Synonym,9391/3,Epithelial ependymoma
+Synonym,9392/3,Ependymoblastoma
+Synonym,9400/3,Astrocytic glioma
+Synonym,9400/3,Astroglioma
+Synonym,9411/3,"Gemistocytc astrocytoma, IDH-mutant"
+Synonym,9411/3,Gemistocytoma
+Synonym,9420/3,Fibrous astrocytoma
+Synonym,9421/1,"Spongioblastoma, NOS"
+Synonym,9421/1,Juvenile astrocytoma
+Synonym,9421/1,Piloid astrocytoma
+Synonym,9423/3,Primitive polar spongioblastoma
+Synonym,9423/3,Spongioblastoma polare
+Synonym,9440/3,Glioblastoma multiforme
+Synonym,9440/3,Spongioblastoma multiforme
+Synonym,9441/3,Monstrocellular sarcoma
+Synonym,9442/3,Glioblastoma with sarcomatous component
+Synonym,9445/3,"Glioblastoma, secondary, IDH-mutant"
+Synonym,9471/3,Circumscribed arachnoidal cerebellar sarcoma
+Synonym,9471/3,Desmoplastic medulloblastoma
+Synonym,9473/3,"Primitive neuroectodermal tumor, NOS"
+Synonym,9473/3,"PNET, NOS"
+Synonym,9473/3,CPNET
+Synonym,9500/3,Central neuroblastoma
+Synonym,9500/3,CNS neuroblastoma
+Synonym,9500/3,Sympathicoblastoma
+Synonym,9501/0,"Diktyoma, benign"
+Synonym,9501/3,"Diktyoma, malignant"
+Synonym,9505/1,Glioneuroma
+Synonym,9505/1,Neuroastrocytoma
+Synonym,9506/1,"Neurocytoma, NOS"
+Synonym,9506/1,Lipomatous medulloblastoma
+Synonym,9506/1,Medullocytoma
+Synonym,9506/1,Neurolipocytoma
+Synonym,9521/3,Esthesioneurocytoma
+Synonym,9522/3,Esthesioneuroblastoma
+Synonym,9523/3,Esthesioneuroepithelioma
+Synonym,9530/3,Leptomeningeal sarcoma
+Synonym,9530/3,Meningeal sarcoma
+Synonym,9530/3,"Meningioma, anaplastic"
+Synonym,9530/3,Meningothelial sarcoma
+Synonym,9531/0,Endotheliomatous meningioma
+Synonym,9531/0,Syncytial meningioma
+Synonym,9532/0,Fibroblastic meningioma
+Synonym,9535/0,Angioblastic meningioma
+Synonym,9537/0,Mixed meningioma
+Synonym,9540/3,"MPNST, NOS"
+Synonym,9540/3,Neurofibrosarcoma
+Synonym,9540/3,Neurogenic sarcoma
+Synonym,9540/3,Neurosarcoma
+Synonym,9542/3,Epithelioid MPNST
+Synonym,9550/0,Plexiform neuroma
+Synonym,9560/0,"Neurilemoma, NOS"
+Synonym,9560/0,Neurinoma
+Synonym,9560/1,Pigmented schwannoma
+Synonym,9560/3,"Malignant schwannoma, NOS"
+Synonym,9560/3,Neurilemosarcoma
+Synonym,9561/3,Malignant schwannoma with rhabdomyoblastic differentiation
+Synonym,9561/3,MPNST with rhabdomyoblastic differentiation
+Synonym,9561/3,"Triton tumor, malignant"
+Synonym,9562/0,Neurothekeoma
+Synonym,9580/0,"Granular cell myoblastoma, NOS"
+Synonym,9580/3,"Granular cell myoblastoma, malignant"
+Synonym,9590/3,"Lymphoma, NOS"
+Synonym,9590/3,Microglioma
+Synonym,9591/3,"Non-Hodgkin lymphoma, NOS"
+Synonym,9591/3,"Lymphosarcoma, diffuse"
+Synonym,9591/3,"Reticulosarcoma, NOS"
+Synonym,9591/3,"Reticulum cell sarcoma, diffuse"
+Synonym,9591/3,"Reticulosarcoma, diffuse"
+Synonym,9591/3,"Malignant lymphoma, cleaved cell, NOS"
+Synonym,9591/3,"Malignant lymphoma, small cleaved cell, NOS"
+Synonym,9591/3,"Malignant lymphoma, undifferentiated cell type, NOS"
+Synonym,9591/3,"Malignant lymphoma, undifferentiated cell, non-Burkitt"
+Synonym,9650/3,"Hodgkin disease, NOS"
+Synonym,9650/3,"Malignant lymphoma, Hodgkin"
+Synonym,9651/3,"Classical Hodgkin lymphoma, lymphocyte-rich"
+Synonym,9651/3,"Hodgkin disease, lymphocyte predominance, diffuse"
+Synonym,9651/3,"Hodgkin disease, lymphocytic-histiocytic predominance"
+Synonym,9652/3,"Classical Hodgkin lymphoma, mixed cellularity, NOS"
+Synonym,9653/3,"Classical Hodgkin lymphoma, lymphocyte depletion, NOS"
+Synonym,9654/3,"Classical Hodgkin lymphoma, lymphocyte depletion, diffuse fibrosis"
+Synonym,9655/3,"Classical Hodgkin lymphoma, lymphocyte depletion, reticular"
+Synonym,9659/3,"Hodgkin paragranuloma, NOS"
+Synonym,9659/3,"Hodgkin paragranuloma, nodular"
+Synonym,9663/3,"Classical Hodgkin lymphoma, nodular sclerosis, NOS"
+Synonym,9663/3,"Hodgkin disease, nodular sclerosis, NOS"
+Synonym,9664/3,"Classical Hodgkin lymphoma, nodular sclerosis, cellular phase"
+Synonym,9665/3,"Classical Hodgkin lymphoma, nodular sclerosis, grade 1"
+Synonym,9665/3,"Hodgkin disease, nodular sclerosis, lymphocyte predominance"
+Synonym,9665/3,"Hodgkin disease, nodular sclerosis, mixed cellularity"
+Synonym,9667/3,"Classical Hodgkin lymphoma, nodular sclerosis, grade 2"
+Synonym,9667/3,"Hodgkin disease, nodular sclerosis, lymphocyte depletion"
+Synonym,9667/3,"Hodgkin disease, nodular sclerosis, syncytial variant"
+Synonym,9671/3,"Malignant lymphoma, lymphoplasmacytoid"
+Synonym,9673/1,In situ mantle cell lymphoma
+Synonym,9673/3,"Malignant lymphoma, centrocytic"
+Synonym,9673/3,"Malignant lymphoma, lymphocytic, intermediate differentiation, diffuse"
+Synonym,9673/3,Malignant lymphomatous polyposis
+Synonym,9673/3,Mantle zone lymphoma
+Synonym,9675/3,"Malignant lymphoma, centroblastic-centrocytic, NOS"
+Synonym,9675/3,"Malignant lymphoma, centroblastic-centrocytic, diffuse"
+Synonym,9675/3,"Malignant lymphoma, mixed cell type, diffuse"
+Synonym,9675/3,"Malignant lymphoma, mixed lymphocytic-histiocytic, diffuse"
+Synonym,9679/3,Thymic large B-cell lymphoma
+Synonym,9680/3,"Malignant lymphoma, large B-cell, diffuse, NOS"
+Synonym,9680/3,"Malignant lymphoma, histiocytic, NOS"
+Synonym,9680/3,"Malignant lymphoma, large B-cell, NOS"
+Synonym,9680/3,"Malignant lymphoma, large B-cell, diffuse, centroblastic, NOS"
+Synonym,9680/3,"Malignant lymphoma, large cell, NOS"
+Synonym,9680/3,"Malignant lymphoma, large cell, cleaved, NOS"
+Synonym,9680/3,"Malignant lymphoma, large cell, diffuse, NOS"
+Synonym,9680/3,"Malignant lymphoma, large cell, noncleaved, NOS"
+Synonym,9680/3,"Malignant lymphoma, noncleaved, NOS"
+Synonym,9680/3,"Malignant lymphoma, noncleaved, diffuse, NOS"
+Synonym,9680/3,"Malignant lymphoma, histiocytic, diffuse"
+Synonym,9680/3,"Malignant lymphoma, large cell, cleaved and noncleaved"
+Synonym,9680/3,"Malignant lymphoma, large cell, cleaved, diffuse"
+Synonym,9680/3,"Malignant lymphoma, large cell, noncleaved, diffuse"
+Synonym,9684/3,"Malignant lymphoma, immunoblastic, NOS"
+Synonym,9684/3,Immunoblastic sarcoma
+Synonym,9684/3,"Malignant lymphoma, large cell, immunoblastic"
+Synonym,9687/3,Burkitt tumor
+Synonym,9687/3,"Malignant lymphoma, small noncleaved, Burkitt type"
+Synonym,9687/3,"Malignant lymphoma, undifferentiated, Burkitt type"
+Synonym,9687/3,Burkitt cell leukemia
+Synonym,9687/3,"Acute leukemia, Burkitt type"
+Synonym,9687/3,"Acute lymphoblastic leukemia, mature B-cell type"
+Synonym,9687/3,B-ALL
+Synonym,9687/3,FAB L3
+Synonym,9688/3,T-cell rich large B-cell lymphoma
+Synonym,9688/3,Histiocyte-rich large B-cell lymphoma
+Synonym,9689/3,"Splenic marginal zone lymphoma, NOS"
+Synonym,9689/3,Splenic lymphoma with villous lymphocytes
+Synonym,9690/3,"Malignant lymphoma, follicle center, NOS"
+Synonym,9690/3,"Malignant lymphoma, follicular, NOS"
+Synonym,9690/3,"Malignant lymphoma, lymphocytic, nodular, NOS"
+Synonym,9690/3,"Malignant lymphoma, nodular, NOS"
+Synonym,9690/3,"Malignant lymphoma, centroblastic-centrocytic, follicular"
+Synonym,9690/3,"Malignant lymphoma, follicle center, follicular"
+Synonym,9691/3,"Malignant lymphoma, mixed cell type, follicular"
+Synonym,9691/3,"Malignant lymphoma, mixed cell type, nodular"
+Synonym,9691/3,"Malignant lymphoma, mixed lymphocytic-histiocytic, nodular"
+Synonym,9691/3,"Malignant lymphoma, mixed small cleaved and large cell, follicular"
+Synonym,9695/1,In situ follicular lymphoma
+Synonym,9695/3,"Follicular lymphoma, small cleaved cell"
+Synonym,9695/3,"Malignant lymphoma, lymphocytic, poorly differentiated, nodular"
+Synonym,9695/3,"Malignant lymphoma, small cleaved cell, follicular"
+Synonym,9698/3,"Malignant lymphoma, large cell, follicular, NOS"
+Synonym,9698/3,"Malignant lymphoma, noncleaved cell, follicular, NOS"
+Synonym,9698/3,"Follicular lymphoma, grade 3A"
+Synonym,9698/3,"Follicular lymphoma, grade 3B"
+Synonym,9698/3,"Malignant lymphoma, centroblastic, follicular"
+Synonym,9698/3,"Malignant lymphoma, histiocytic, nodular"
+Synonym,9698/3,"Malignant lymphoma, large cell, noncleaved, follicular"
+Synonym,9698/3,"Malignant lymphoma, large cleaved cell, follicular"
+Synonym,9698/3,"Malignant lymphoma, lymphocytic, well differentiated, nodular"
+Synonym,9699/3,"Marginal zone lymphoma, NOS"
+Synonym,9699/3,BALT lymphoma
+Synonym,9699/3,Bronchus associated lymphoid tissue lymphoma
+Synonym,9699/3,MALT lymphoma
+Synonym,9699/3,Monocytoid B-cell lymphoma
+Synonym,9699/3,Mucosa associated lymphoid tissue lymphoma
+Synonym,9699/3,Nodal marginal zone lymphoma
+Synonym,9699/3,SALT lymphoma
+Synonym,9699/3,Skin-associated lymphoid tissue lymphoma
+Synonym,9700/3,Pagetoid reticulosis
+Synonym,9701/3,Sezary disease
+Synonym,9702/3,"Peripheral T-cell lymphoma, NOS"
+Synonym,9702/3,"T-cell lymphoma, NOS"
+Synonym,9702/3,"Peripheral T-cell lymphoma, large cell"
+Synonym,9702/3,"Peripheral T-cell lymphoma, pleomorphic medium and large cell"
+Synonym,9702/3,"Peripheral T-cell lymphoma, pleomorphic small cell"
+Synonym,9702/3,T-zone lymphoma
+Synonym,9702/3,Lennert lymphoma
+Synonym,9705/3,Angioimmunoblastic lymphoma
+Synonym,9705/3,"Peripheral T-cell lymphoma, AILD (Angioimmunoblastic Lymphadenopathy with Dysproteinemia)"
+Synonym,9709/3,"Cutaneous lymphoma, NOS"
+Synonym,9712/3,Intravascular B-cell lymphoma
+Synonym,9712/3,Angioendotheliomatosis
+Synonym,9712/3,Angiotropic lymphoma
+Synonym,9714/3,Large cell (Ki-1+) lymphoma
+Synonym,9714/3,"Anaplastic large cell lymphoma, CD30+"
+Synonym,9716/3,Hepatosplenic gamma-delta cell lymphoma
+Synonym,9717/3,Enteropathy associated T-cell lymphoma
+Synonym,9717/3,Enteropathy type intestinal T-cell lymphoma
+Synonym,9718/1,Lymphomatoid papulosis
+Synonym,9718/3,Primary cutaneous CD30+ large T-cell lymphoma
+Synonym,9719/3,"Malignant reticulosis, NOS"
+Synonym,9719/3,Angiocentric T-cell lymphoma
+Synonym,9719/3,"Extranodal NK/T-cell lymphoma, nasal type"
+Synonym,9719/3,Malignant midline reticulosis
+Synonym,9719/3,Polymorphic reticulosis
+Synonym,9719/3,T/NK-cell lymphoma
+Synonym,9725/1,Hydroa vacciniforme-like lymphoma
+Synonym,9727/3,"Malignant lymphoma, lymphoblastic, NOS"
+Synonym,9727/3,Lymphoblastoma
+Synonym,9727/3,"Malignant lymphoma, convoluted cell"
+Synonym,9731/3,Plasma cell tumor
+Synonym,9731/3,Plasmacytoma of bone
+Synonym,9731/3,Solitary myeloma
+Synonym,9731/3,Solitary plasmacytoma
+Synonym,9732/3,Multiple myeloma
+Synonym,9732/3,"Myeloma, NOS"
+Synonym,9732/3,Myelomatosis
+Synonym,9733/3,Plasmacytic leukemia
+Synonym,9734/3,Extraosseous plasmacytoma
+Synonym,9738/3,Large B-cell lymphoma arising in HHV8-associated multicentric Castleman disease
+Synonym,9740/1,"Mast cell tumor, NOS"
+Synonym,9740/3,Malignant mast cell tumor
+Synonym,9740/3,Malignant mastocytoma
+Synonym,9741/3,Systemic tissue mast cell disease
+Synonym,9751/3,Langerhans cell granulomatosis
+Synonym,9757/3,Interdigitating cell sarcoma
+Synonym,9762/3,Franklin disease
+Synonym,9764/3,Mediterranean lymphoma
+Synonym,9765/1,MGUS
+Synonym,9765/1,"Monoclonal gammopathy, NOS"
+Synonym,9767/1,Immunoblastic lymphadenopathy (IBL)
+Synonym,9769/1,Primary amyloidosis
+Synonym,9769/1,Systemic light chain disease
+Synonym,9801/3,Blast cell leukemia
+Synonym,9801/3,Stem cell leukemia
+Synonym,9801/3,Undifferentiated leukemia
+Synonym,9811/3,c-ALL
+Synonym,9811/3,Common ALL
+Synonym,9811/3,Common precursor B ALL
+Synonym,9811/3,Pre-B ALL
+Synonym,9811/3,Pre-pre-B ALL
+Synonym,9811/3,Pro-B ALL
+Synonym,9811/3,Precursor B-cell lymphoblastic lymphoma
+Synonym,9820/3,Aleukemic lymphatic leukemia
+Synonym,9820/3,Aleukemic lymphocytic leukemia
+Synonym,9820/3,Subacute lymphatic leukemia
+Synonym,9820/3,Subacute lymphocytic leukemia
+Synonym,9823/3,Chronic lymphatic leukemia
+Synonym,9823/3,Chronic lymphocytic leukemia
+Synonym,9823/3,"Chronic lymphocytic leukemia, B-cell type"
+Synonym,9823/3,Chronic lymphoid leukemia
+Synonym,9823/3,"Malignant lymphoma, small B lymphocytic, NOS"
+Synonym,9823/3,"Malignant lymphoma, lymphocytic, NOS"
+Synonym,9823/3,"Malignant lymphoma, lymphocytic, diffuse, NOS"
+Synonym,9823/3,"Malignant lymphoma, small cell, NOS"
+Synonym,9823/3,"Malignant lymphoma, small lymphocytic, NOS"
+Synonym,9823/3,"Malignant lymphoma, lymphocytic, well differentiated, diffuse"
+Synonym,9823/3,"Malignant lymphoma, small cell diffuse"
+Synonym,9823/3,"Malignant lymphoma, small lymphocytic, diffuse"
+Synonym,9827/3,Adult T-cell leukemia
+Synonym,9827/3,Adult T-cell lymphoma
+Synonym,9827/3,Adult T-cell lymphoma/leukemia
+Synonym,9831/3,"Large granular lymphocytosis, NOS"
+Synonym,9831/3,NK-cell large granular lymphocytic leukemia
+Synonym,9831/3,T-cell large granular lymphocytosis
+Synonym,9835/3,"Acute lymphoblastic leukemia, NOS"
+Synonym,9835/3,"Acute lymphoblastic leukemia, L2 type, NOS"
+Synonym,9835/3,"Acute lymphoblastic leukemia-lymphoma, NOS"
+Synonym,9835/3,"Lymphoblastic leukemia, NOS"
+Synonym,9835/3,Acute lymphatic leukemia
+Synonym,9835/3,Acute lymphocytic leukemia
+Synonym,9835/3,Acute lymphoid leukemia
+Synonym,9835/3,FAB L1
+Synonym,9835/3,FAB L2
+Synonym,9835/3,"Precursor cell lymphoblastic leukemia, not phenotyped"
+Synonym,9835/3,"Acute lymphoblastic leukemia, precursor-cell type"
+Synonym,9837/3,Cortical T ALL
+Synonym,9837/3,Mature T ALL
+Synonym,9837/3,Pre-T ALL
+Synonym,9837/3,Pro-T ALL
+Synonym,9837/3,Precursor T-cell lymphoblastic lymphoma
+Synonym,9840/3,"Acute myeloid leukemia, M6 type"
+Synonym,9840/3,Acute erythremia
+Synonym,9840/3,Acute erythremic myelosis
+Synonym,9840/3,AML M6
+Synonym,9840/3,Di Guglielmo disease
+Synonym,9840/3,"Erythremic myelosis, NOS"
+Synonym,9840/3,Erythroleukemia
+Synonym,9840/3,FAB M6
+Synonym,9840/3,M6A
+Synonym,9840/3,M6B
+Synonym,9860/3,"Granulocytic leukemia, NOS"
+Synonym,9860/3,"Myelocytic leukemia, NOS"
+Synonym,9860/3,"Myelogenous leukemia, NOS"
+Synonym,9860/3,"Myelomonocytic leukemia, NOS"
+Synonym,9860/3,"Non-lymphocytic leukemia, NOS"
+Synonym,9860/3,Aleukemic granulocytic leukemia
+Synonym,9860/3,Aleukemic myelogenous leukemia
+Synonym,9860/3,Subacute granulocytic leukemia
+Synonym,9860/3,Subacute myelogenous leukemia
+Synonym,9861/3,Acute granulocytic leukemia
+Synonym,9861/3,Acute myelocytic leukemia
+Synonym,9861/3,Acute myelogenous leukemia
+Synonym,9861/3,Acute non-lymphocytic leukemia
+Synonym,9863/3,"Chronic granulocytic leukemia, NOS"
+Synonym,9863/3,"Chronic myelocytic leukemia, NOS"
+Synonym,9863/3,"Chronic myelogenous leukemia, NOS"
+Synonym,9866/3,"Acute promyelocytic leukemia, NOS"
+Synonym,9866/3,"Acute myeloid leukemia, PML/RAR-alpha"
+Synonym,9866/3,"Acute myeloid leukemia, t(15;17)(q22;q11-12)"
+Synonym,9866/3,"Acute promyelocytic leukemia, PML/RAR-alpha"
+Synonym,9866/3,FAB M3
+Synonym,9867/3,FAB M4
+Synonym,9871/3,"Acute myeloid leukemia, CBF-beta/MYH11"
+Synonym,9871/3,"Acute myeloid leukemia, inv(16)(p13;q22)"
+Synonym,9871/3,"Acute myeloid leukemia, t(16;16)(p13;q11)"
+Synonym,9871/3,Acute myelomonocytic leukemia with abnormal eosinophils
+Synonym,9871/3,FAB M4Eo
+Synonym,9872/3,Acute myeloblastic leukemia
+Synonym,9872/3,FAB M0
+Synonym,9873/3,FAB M1
+Synonym,9874/3,"FAB M2, NOS"
+Synonym,9875/3,"Chronic granulocytic leukemia, BCR/ABL"
+Synonym,9875/3,"Chronic granulocytic leukemia, Philadelphia chromosome (Ph1) positive"
+Synonym,9875/3,"Chronic granulocytic leukemia, t(9;22)(q34;q11)"
+Synonym,9875/3,"Chronic myelogenous leukemia, Philadelphia chromosome (Ph1) positive"
+Synonym,9875/3,"Chronic myelogenous leukemia, t(9;22)(q34;q11)"
+Synonym,9891/3,"Monoblastic leukemia, NOS"
+Synonym,9891/3,Acute monoblastic leukemia
+Synonym,9891/3,FAB M5
+Synonym,9895/3,Acute myeloid leukemia with multilineage dysplasia
+Synonym,9895/3,Acute myeloid leukemia with prior myelodysplastic syndrome
+Synonym,9895/3,Acute myeloid leukemia without prior myelodysplastic syndrome
+Synonym,9896/3,"Acute myeloid leukemia, AML1(CBF-alpha)/ETO"
+Synonym,9896/3,Acute myeloid leukemia with t(8;21)(q22;q22); RUNX1-RUNX1T1
+Synonym,9896/3,"FAB M2, AML1(CBF-alpha)/ETO"
+Synonym,9896/3,"FAB M2, t(8;21)(q22;q22)"
+Synonym,9897/3,"Acute myeloid leukemia, MLL"
+Synonym,9897/3,Acute myeloid leukemia with t(9;11)(p22;q23); MLLT3-MLL
+Synonym,9910/3,Megakaryocytic leukemia
+Synonym,9910/3,FAB M7
+Synonym,9920/3,"Therapy-related acute myeloid leukemia, NOS"
+Synonym,9930/3,Chloroma
+Synonym,9930/3,Granulocytic sarcoma
+Synonym,9931/3,"Acute myelosclerosis, NOS"
+Synonym,9931/3,"Acute panmyelosis, NOS"
+Synonym,9931/3,Acute myelofibrosis
+Synonym,9931/3,Malignant myelosclerosis
+Synonym,9940/3,Leukemic reticuloendotheliosis
+Synonym,9945/3,Chronic myelomonocytic leukemia in transformation
+Synonym,9946/3,Juvenile chronic myelomonocytic leukemia
+Synonym,9950/3,Chronic erythremia
+Synonym,9950/3,Polycythemia rubra vera
+Synonym,9950/3,Proliferative polycythemia
+Synonym,9960/3,"Chronic myeloproliferative disease, NOS"
+Synonym,9960/3,Chronic myeloproliferative disorder
+Synonym,9960/3,"Myeloproliferative disease, NOS"
+Synonym,9961/3,Agnogenic myeloid metaplasia
+Synonym,9961/3,Chronic idiopathic myelofibrosis
+Synonym,9961/3,Megakaryocytic myelosclerosis
+Synonym,9961/3,Myelofibrosis as a result of myeloproliferative disease
+Synonym,9961/3,Myelofibrosis with myeloid metaplasia
+Synonym,9961/3,Myelosclerosis with myeloid metaplasia
+Synonym,9962/3,Essential hemorrhagic thrombocythemia
+Synonym,9962/3,Idiopathic hemorrhagic thrombocythemia
+Synonym,9962/3,Idiopathic thrombocythemia
+Synonym,9964/3,Hypereosinophilic syndrome
+Synonym,9970/1,"Lymphoproliferative disease, NOS"
+Synonym,9971/1,"PTLD, NOS"
+Synonym,9980/3,"Refractory anemia, NOS"
+Synonym,9980/3,Refractory anemia without sideroblasts
+Synonym,9980/3,Refractory neutropenia
+Synonym,9980/3,Refractory thrombocytopenia
+Synonym,9982/3,Refractory anemia with sideroblasts
+Synonym,9982/3,RARS
+Synonym,9982/3,Refractory anemia with ring sideroblasts associated with marked thrombocytosis
+Synonym,9982/3,"Refractory anemia with ring sideroblasts, NOS"
+Synonym,9982/3,"Myelodysplastic syndrome with ring sideroblasts, NOS"
+Synonym,9983/3,"Refractory anemia with excess blasts, NOS"
+Synonym,9983/3,"RAEB, NOS"
+Synonym,9983/3,RAEB I
+Synonym,9983/3,RAEB II
+Synonym,9984/3,RAEB-T
+Synonym,9985/3,Refractory cytopenia with multilineage dysplasia
+Synonym,9986/3,Myelodysplastic syndrome with 5q deletion (5q-) syndrome
+Synonym,9987/3,"Therapy-related myelodysplastic syndrome, alkylating agent related"
+Synonym,9987/3,"Therapy-related myelodysplastic syndrome, epipodophyllotoxin-related"
+Synonym,9989/3,Preleukemia
+Synonym,9989/3,Preleukemic syndrome

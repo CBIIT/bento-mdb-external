@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<databaseChangeLog 
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:neo4j="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xsi:schemaLocation="
+        http://www.liquibase.org/xml/ns/dbchangelog 
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+<changeSet id="1" author="Tazeen">
+
+<neo4j:cypher><![CDATA[
+CALL {
+
+
+// ---------- MATCH TARGET STRUCTURE ----------
+MATCH (p:property)-[:has_value_set]->(vs:value_set {handle: "uberon_terms_valueset"})
+MATCH (p)-[:has_concept]->(c:concept)
+OPTIONAL MATCH (c)-[:has_tag]->(tag:tag)
+
+// ---------- DELETE ----------
+DETACH DELETE p, c, tag
+
+}
+
+
+]]></neo4j:cypher>
+</changeSet>
+
+</databaseChangeLog>

@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<databaseChangeLog 
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xmlns:neo4j="http://www.liquibase.org/xml/ns/dbchangelog-ext"
+    xsi:schemaLocation="
+        http://www.liquibase.org/xml/ns/dbchangelog 
+        http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-latest.xsd">
+
+<changeSet id="1" author="Tazeen">
+
+  <neo4j:cypher><![CDATA[
+
+    CALL {
+    MATCH (vs:value_set {handle: "uberon_terms_valueset"})
+
+    UNWIND [
+    { cde_handle: "disease_primary_site_of_disease_uberon_identifier", origin_id: "14883047" },
+    { cde_handle: "disease_tissue_or_organ_of_origin_anatomic_site_uberon_identifier", origin_id: "14883058" },
+    { cde_handle: "disease_site_of_resection_or_biopsy_uberon_identifier", origin_id: "14883054" },
+    { cde_handle: "specimen_original_anatomic_site_uberon_identifier", origin_id: "12083894" },
+    { cde_handle: "specimen_original_anatomic_site_uberon_name", origin_id: "12299653" }
+    ] AS row
+
+    MATCH (cde:term {
+        handle: row.cde_handle,
+        origin_id: row.origin_id,
+        origin_name: "caDSR",
+        origin_version: "1.00"
+    })
+
+    MERGE (cde)-[:specifies_value_set]->(vs)
+
+    }
+
+    ]]></neo4j:cypher>
+  </changeSet>
+
+</databaseChangeLog>
