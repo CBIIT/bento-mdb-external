@@ -9,8 +9,8 @@ URI = "bolt://localhost:7687"
 USERNAME = ""
 PASSWORD = "hello"
 
-DRY_RUN = False
-LOG_FILE = "/Users/apple/Documents/FNL/ICDO/logs/05_icdo_valueset_integration.cql"
+DRY_RUN = True
+LOG_FILE = "/Users/apple/Documents/FNL/External Ontology Ingestion Github/ICDO/logs/05_icdo_valueset_integration.cql"
 
 cde_commit = "CDEPV-20260428"
 vs_commit = "test-ICDO-20260428"
